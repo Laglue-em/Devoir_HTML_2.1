@@ -9,11 +9,12 @@ Cela a été très agréable de travailler avec HTML. C'est vrai que, sans CSS, 
 
 Maintenant, il ne me reste plus qu'à croiser les doigts pour avoir une bonne note !
 
-Ci-dessous, vous trouverez les captures d'écran de mon site.<br>
+Ci-dessous, vous trouverez les captures d'écran de mon site.
 <br>
 <br>
 <br>
--
+<br>
+
 EN/
 I created this website as part of my Bachelor's degree in Computer Science at IED Paris 8.
 
