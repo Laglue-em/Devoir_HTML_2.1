@@ -11,5 +11,9 @@ Maintenant, il ne me reste plus qu'à croiser les doigts pour avoir une bonne no
 Ci-dessous, vous trouverez les captures d'écran de mon site.
 
 Émilie
+
 <img width="1751" height="857" alt="capture_site_kaminsky2" src="https://github.com/user-attachments/assets/2d425c4b-6e20-4129-b9a4-6bd5dc9dc396" />
+
+<img width="1585" height="688" alt="capture_kaminsky3" src="https://github.com/user-attachments/assets/f0fb9d75-8d9b-4acf-bbb0-642318070017" />
+
 <img width="1190" height="682" alt="capture_site_kaminsky" src="https://github.com/user-attachments/assets/4266d740-68ba-4789-8508-0586510a863d" />
